@@ -1,0 +1,429 @@
+{
+  "$schema": "../.github/schema/airportConfig.schema.json",
+  "version": "v1.0.0",
+  "ICAO": "LFST",
+  "Coordinates": "48.538300:7.628230:2000",
+  "Hoppie": {
+    "MessageTemplate": "LFST GATE INFO EXPECT GATE {terminal}"
+  },
+  "Stands": {
+    "A1": {
+      "Coordinates": "48.545245:7.631550:20",
+      "Code": "BC",
+      "Wingspan": 24.57,
+      "Use": "A",
+      "Callsigns": ["EZS", "EZY", "EJU"],
+      "Priority": 40,
+      "Terminal": "A1"
+    },
+    "A2": {
+      "Coordinates": "48.545625:7.632196:20",
+      "Code": "BC",
+      "Wingspan": 24.57,
+      "Use": "A",
+      "Callsigns": ["EZS", "EZY", "EJU"],
+      "Priority": 40,
+      "Terminal": "A2"
+    },
+    "A3": {
+      "Coordinates": "48.546125:7.631463:20",
+      "Code": "BC",
+      "Wingspan": 28.72,
+      "Use": "A",
+      "Callsigns": ["EZS", "EZY", "EJU"],
+      "Priority": 40,
+      "Terminal": "A3"
+    },
+    "A4": {
+      "Coordinates": "48.545864:7.631030:20",
+      "Code": "BC",
+      "Wingspan": 28.72,
+      "Use": "A",
+      "Callsigns": ["EZS", "EZY", "EJU"],
+      "Priority": 40,
+      "Terminal": "A4"
+    },
+    "A5": {
+      "Coordinates": "48.545223:7.630209:20",
+      "Code": "C",
+      "Wingspan": 35.92,
+      "Use": "A",
+      "Callsigns": ["EZS", "EZY", "EJU"],
+      "Priority": 40,
+      "Terminal": "A5"
+    },
+    "A6": {
+      "Coordinates": "48.544012:7.629736:20",
+      "Code": "C",
+      "Wingspan": 35.92,
+      "Use": "A",
+      "Priority": 60,
+      "Terminal": "A6"
+    },
+    "A15": {
+      "Coordinates": "48.544576:7.628921:25",
+      "Code": "D",
+      "Wingspan": 44.83,
+      "Use": "A",
+      "Block": ["A16", "A17C"],
+      "Priority": 50,
+      "Terminal": "A15",
+      "Remark": {
+        "ABCDEF": "Push"
+      }
+    },
+    "A16": {
+      "Coordinates": "48.544454:7.629198:20",
+      "Code": "C",
+      "Wingspan": 35.8,
+      "Use": "A",
+      "Block": ["A15", "A17", "A17C"],
+      "Priority": 50,
+      "Terminal": "A16"
+    },
+    "A17": {
+      "Coordinates": "48.544271:7.628839:20",
+      "Code": "C",
+      "Wingspan": 35.8,
+      "Use": "A",
+      "Block": ["A16", "A17C"],
+      "Priority": 50,
+      "Terminal": "A17",
+      "Remark": {
+        "ABCDEF": "Push"
+      }
+    },
+    "A17C": {
+      "Coordinates": "48.543948:7.628878:20",
+      "Code": "C",
+      "Wingspan": 28.42,
+      "Use": "A",
+      "Block": ["A15", "A16", "A17"],
+      "Priority": 99,
+      "Terminal": "A17C"
+    },
+    "A18": {
+      "Coordinates": "48.544034:7.628123:20",
+      "Code": "C",
+      "Wingspan": 35.8,
+      "Use": "A",
+      "Block": ["A19", "A91"],
+      "Priority": 60,
+      "Terminal": "A18",
+      "Remark": {
+        "ABCDEF": "Push"
+      }
+    },
+    "A19": {
+      "Coordinates": "48.544035:7.628155:30",
+      "Code": "E",
+      "Wingspan": 64.92,
+      "Use": "A",
+      "Block": ["A18", "A20", "A20 VIP", "A91"],
+      "Priority": 50,
+      "Terminal": "A19",
+      "Remark": {
+        "ABCDEF": "Push"
+      }
+    },
+    "A20": {
+      "Coordinates": "48.543557:7.627936:25",
+      "Code": "D",
+      "Wingspan": 44.83,
+      "Use": "A",
+      "Block": ["A19", "A20 VIP", "A91"],
+      "Priority": 60,
+      "Terminal": "A20",
+      "Remark": {
+        "ABCDEF": "Push"
+      }
+    },
+    "A20 VIP": {
+      "Coordinates": "48.543225:7.627936:20",
+      "Code": "C",
+      "Wingspan": 28.72,
+      "Use": "P",
+      "Block": ["A19", "A20", "A91"],
+      "Priority": 99,
+      "Terminal": "A20 VIP"
+    },
+    "A21": {
+      "Coordinates": "48.543400:7.627169:25",
+      "Code": "CD",
+      "Wingspan": 38.05,
+      "Use": "A",
+      "Block": ["A22"],
+      "Priority": 60,
+      "Terminal": "A21"
+    },
+    "A22": {
+      "Coordinates": "48.543368:7.627063:20",
+      "Code": "C",
+      "Wingspan": 35.92,
+      "Use": "A",
+      "Block": ["A21"],
+      "Priority": 60,
+      "Terminal": "A22"
+    },
+    "A23": {
+      "Coordinates": "48.542944:7.626408:20",
+      "Code": "C",
+      "Wingspan": 35.92,
+      "Use": "A",
+      "Block": ["A25", "A52"],
+      "Priority": 70,
+      "Terminal": "A23"
+    },
+    "A24": {
+      "Coordinates": "48.541726:7.626985:20",
+      "Code": "C",
+      "Wingspan": 35.92,
+      "Use": "A",
+      "Callsigns": ["RYR"],
+      "Priority": 40,
+      "Terminal": "A24"
+    },
+    "A25": {
+      "Coordinates": "48.542754:7.625991:20",
+      "Code": "C",
+      "Wingspan": 35.92,
+      "Use": "A",
+      "Block": ["A23", "A52"],
+      "Priority": 70,
+      "Terminal": "A25"
+    },
+    "A26": {
+      "Coordinates": "48.541301:7.626191:20",
+      "Code": "C",
+      "Wingspan": 28.72,
+      "Use": "A",
+      "Callsigns": ["RYR"],
+      "Priority": 40,
+      "Terminal": "A26"
+    },
+    "A27": {
+      "Coordinates": "48.542321:7.625416:20",
+      "Code": "C",
+      "Wingspan": 28.72,
+      "Use": "A",
+      "Callsigns": ["RYR"],
+      "Priority": 40,
+      "Terminal": "A27"
+    },
+    "A28": {
+      "Coordinates": "48.541908:7.624888:20",
+      "Code": "C",
+      "Wingspan": 28.72,
+      "Use": "A",
+      "Callsigns": ["RYR"],
+      "Priority": 40,
+      "Terminal": "A28"
+    },
+    "A29": {
+      "Coordinates": "48.541438:7.624037:20",
+      "Code": "BC",
+      "Wingspan": 35.8,
+      "Use": "AH",
+      "Priority": 99,
+      "Terminal": "A29"
+    },
+    "A30": {
+      "Coordinates": "48.541293:7.623790:20",
+      "Code": "BC",
+      "Wingspan": 35.9,
+      "Use": "AH",
+      "Priority": 99,
+      "Terminal": "A30"
+    },
+    "A52": {
+      "Coordinates": "48.542867:7.626133:20",
+      "Code": "C",
+      "Wingspan": 35.92,
+      "Use": "A",
+      "Block": ["A23", "A25"],
+      "Priority": 70,
+      "Terminal": "A52"
+    },
+    "A91": {
+      "Coordinates": "48.543708:7.628063:20",
+      "Code": "C",
+      "Wingspan": 35.8,
+      "Use": "A",
+      "Block": ["A18", "A19", "A20", "A20 VIP"],
+      "Priority": 60,
+      "Terminal": "A91"
+    },
+    "B1": {
+      "Coordinates": "48.540816:7.623000:25",
+      "Code": "CD",
+      "Wingspan": 43.9,
+      "Use": "CM",
+      "Block": ["B2"],
+      "Priority": 60,
+      "Terminal": "B1"
+    },
+    "B2": {
+      "Coordinates": "48.540619:7.622703:30",
+      "Code": "CDE",
+      "Wingspan": 64.92,
+      "Use": "CM",
+      "Block": ["B1", "B3"],
+      "Priority": 80,
+      "Terminal": "B2"
+    },
+    "B3": {
+      "Coordinates": "48.540439:7.622248:25",
+      "Code": "CD",
+      "Wingspan": 43.9,
+      "Use": "CM",
+      "Block": ["B2"],
+      "Priority": 60,
+      "Terminal": "B3"
+    },
+    "B4": {
+      "Coordinates": "48.539393:7.621401:15",
+      "Code": "B",
+      "Wingspan": 20.1,
+      "Use": "P",
+      "Priority": 0,
+      "Terminal": "B4"
+    },
+    "LIGHT ACFT": {
+      "Coordinates": "48.539625:7.621339:20",
+      "Code": "A",
+      "Wingspan": 15,
+      "Use": "P",
+      "Priority": 99,
+      "Apron": {
+        "Size": 5,
+        "Coordinates": [
+          "48.539607:7.621057",
+          "48.539831:7.621422",
+          "48.539643:7.621621",
+          "48.539419:7.621256"
+        ]
+      },
+      "Terminal": "LIGHT ACFT"
+    },
+    "B5": {
+      "Coordinates": "48.539345:7.620841:20",
+      "Code": "C",
+      "Wingspan": 28.65,
+      "Use": "P",
+      "Priority": 0,
+      "Terminal": "B5"
+    },
+    "B6A": {
+      "Coordinates": "48.538662:7.620383:15",
+      "Code": "B",
+      "Wingspan": 16.32,
+      "Use": "P",
+      "Priority": 0,
+      "Terminal": "B6A"
+    },
+    "B6B": {
+      "Coordinates": "48.538816:7.620166:15",
+      "Code": "B",
+      "Wingspan": 21.38,
+      "Use": "P",
+      "Priority": 0,
+      "Terminal": "B6B"
+    },
+    "B6C": {
+      "Coordinates": "48.538985:7.619939:15",
+      "Code": "B",
+      "Wingspan": 19.61,
+      "Use": "P",
+      "Priority": 0,
+      "Terminal": "B6C"
+    },
+    "B6D": {
+      "Coordinates": "48.539195:7.619759:15",
+      "Code": "B",
+      "Wingspan": 23.72,
+      "Use": "P",
+      "Priority": 99,
+      "Terminal": "B6D"
+    },
+    "B7": {
+      "Coordinates": "48.538261:7.619733:15",
+      "Code": "B",
+      "Wingspan": 20.05,
+      "Use": "P",
+      "Priority": 0,
+      "Terminal": "B7"
+    },
+    "B8": {
+      "Coordinates": "48.538433:7.619513:15",
+      "Code": "B",
+      "Wingspan": 20.05,
+      "Use": "P",
+      "Priority": 0,
+      "Terminal": "B8"
+    },
+    "B9": {
+      "Coordinates": "48.538599:7.619293:15",
+      "Code": "B",
+      "Wingspan": 16,
+      "Use": "P",
+      "Priority": 0,
+      "Terminal": "B9"
+    },
+    "B11A": {
+      "Coordinates": "48.539007:7.619161:10",
+      "Code": "A",
+      "Wingspan": 13.6,
+      "Use": "P",
+      "Priority": 99,
+      "Terminal": "B11A"
+    },
+    "B11B": {
+      "Coordinates": "48.538900:7.618980:10",
+      "Code": "A",
+      "Wingspan": 13.6,
+      "Use": "P",
+      "Priority": 99,
+      "Terminal": "B11B"
+    },
+    "B11C": {
+      "Coordinates": "48.538794:7.618794:10",
+      "Code": "A",
+      "Wingspan": 13.6,
+      "Use": "P",
+      "Priority": 99,
+      "Terminal": "B11C"
+    },
+    "B11D": {
+      "Coordinates": "48.538691:7.618618:10",
+      "Code": "A",
+      "Wingspan": 13.6,
+      "Use": "P",
+      "Priority": 99,
+      "Terminal": "B11D"
+    },
+    "B12": {
+      "Coordinates": "48.538345:7.618826:10",
+      "Code": "A",
+      "Wingspan": 14,
+      "Use": "P",
+      "Priority": 0,
+      "Terminal": "B12"
+    },
+    "B13": {
+      "Coordinates": "48.538121:7.619125:10",
+      "Code": "A",
+      "Wingspan": 14,
+      "Use": "P",
+      "Priority": 0,
+      "Terminal": "B13"
+    },
+    "B14": {
+      "Coordinates": "48.537868:7.619461:10",
+      "Code": "A",
+      "Wingspan": 14,
+      "Use": "P",
+      "Priority": 0,
+      "Terminal": "B14"
+    }
+  }
+}
